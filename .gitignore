@@ -1,0 +1,61 @@
+# ── Core implementation (not published) ──────────────────────────────────────
+analysis.py
+generate_report.py
+generate_presentation_guide.py
+
+# ── Internal outputs (quality reports / validation logs) ──────────────────────
+outputs/data_quality_report.csv
+outputs/metric_validation_summary.csv
+
+# ── Source data (not redistributable) ────────────────────────────────────────
+data/
+*.csv.gz
+*.parquet
+
+# ── Model weights ─────────────────────────────────────────────────────────────
+checkpoints/
+*.pt
+*.pth
+*.bin
+*.onnx
+
+# ── Sensitive / credentials ───────────────────────────────────────────────────
+.env
+*.env.*
+kaggle.json
+secrets.json
+*_token.txt
+*_key.txt
+
+# ── Python cache ──────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+.conda/
+
+# ── System files ──────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
